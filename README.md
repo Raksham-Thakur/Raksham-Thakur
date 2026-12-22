@@ -8,5 +8,4 @@ Interested in building solutions with AI, Evals, and turning ideas into reliable
 
 **Focus Areas**
 - DevOps & Cloud Engineering
-- AI-Assisted Development
 - Evals & Solution Building
